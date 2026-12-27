@@ -88,7 +88,7 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 android-kotlin-muliplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
 cachefix = { id = "org.gradle.android.cache-fix", version = "3.0.3" }
-codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.25.0" }
+codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.26.0" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
